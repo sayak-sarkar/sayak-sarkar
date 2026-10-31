@@ -52,7 +52,11 @@ Here's some metadata about me:
 <!--START_SECTION:waka-->
 
 ```txt
-No activity tracked
+Other         15 mins               ███████████████████▒░░░░░   77.99 %
+Image (svg)   1 min                 ██░░░░░░░░░░░░░░░░░░░░░░░   08.08 %
+HTML          0 secs                █░░░░░░░░░░░░░░░░░░░░░░░░   03.77 %
+Markdown      0 secs                █░░░░░░░░░░░░░░░░░░░░░░░░   03.49 %
+JavaScript    0 secs                █░░░░░░░░░░░░░░░░░░░░░░░░   03.44 %
 ```
 
 <!--END_SECTION:waka-->
